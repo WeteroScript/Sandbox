@@ -26,3 +26,5 @@ APK workflow запускается вручную через GitHub Actions. В
 - [Android-проект](CppProject/android-project)
 
 Архивный Unity-проект сохранён отдельно в `UnityProject`; он не используется мобильной версией.
+
+<!-- GitHub write-access test -->
